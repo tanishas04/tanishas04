@@ -1,4 +1,4 @@
-<svg width="340" height="135" viewBox="0 0 340 135" xmlns="http://www.w3.org/2000/svg">
+<svg width="340" height="195" viewBox="0 0 340 195" xmlns="http://www.w3.org/2000/svg">
   <style>
   text { font-family: 'Segoe UI', Ubuntu, Sans-Serif; fill: #c9c9c9; }
   .title { font-size: 16px; font-weight: 600; fill: #ffffff; }
@@ -7,12 +7,15 @@
   .big { font-size: 28px; font-weight: 700; fill: #ffffff; }
   .small { font-size: 11px; fill: #9f9f9f; }
 </style>
-  <rect x="0.5" y="0.5" width="339" height="134" rx="6" fill="#151515" stroke="#2a2a2a"/>
+  <rect x="0.5" y="0.5" width="339" height="194" rx="6" fill="#151515" stroke="#2a2a2a"/>
   
   <text x="25" y="30" class="title">Most Used Languages</text>
   <rect x="25" y="55" width="290" height="10" rx="5" fill="#2a2a2a"/>
-  <rect x="25" y="55" width="196.15376637743285" height="10" fill="#b07219"/><rect x="221.15376637743285" y="55" width="93.84623362256715" height="10" fill="#f1e05a"/>
-  <circle cx="30" cy="85" r="4" fill="#b07219"/><text x="42" y="89" class="label">Java 67.64%</text>
-  <circle cx="30" cy="105" r="4" fill="#f1e05a"/><text x="42" y="109" class="label">JavaScript 32.36%</text>
+  <rect x="25" y="55" width="149.07004197271775" height="10" fill="#3572A5"/><rect x="174.07004197271775" y="55" width="46.73850312514257" height="10" fill="#f1e05a"/><rect x="220.8085450978603" y="55" width="32.854715087367126" height="10" fill="#663399"/><rect x="253.66326018522744" y="55" width="32.358570190245906" height="10" fill="#b07219"/><rect x="286.02183037547337" y="55" width="28.978169624526664" height="10" fill="#e34c26"/>
+  <circle cx="30" cy="85" r="4" fill="#3572A5"/><text x="42" y="89" class="label">Python 51.40%</text>
+  <circle cx="30" cy="105" r="4" fill="#f1e05a"/><text x="42" y="109" class="label">JavaScript 16.12%</text>
+  <circle cx="30" cy="125" r="4" fill="#663399"/><text x="42" y="129" class="label">CSS 11.33%</text>
+  <circle cx="30" cy="145" r="4" fill="#b07219"/><text x="42" y="149" class="label">Java 11.16%</text>
+  <circle cx="30" cy="165" r="4" fill="#e34c26"/><text x="42" y="169" class="label">HTML 9.99%</text>
 
 </svg>
